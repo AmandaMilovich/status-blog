@@ -47,7 +47,7 @@ export const App = () => {
     },
   ]
   return (
-    <div className="flex flex-col p-4 gap-4 bg-amber-100 h-screen">
+    <div className="flex flex-col p-4 gap-4 bg-amber-100 h-full min-h-screen">
       {entries.map((entry) => (
         <BlogEntry {...entry} />
       ))}
