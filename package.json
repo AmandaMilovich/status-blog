@@ -1,7 +1,7 @@
 {
   "name": "status-blog",
   "private": true,
-  "version": "0.0.0",
+  "version": "0.0.1",
   "type": "module",
   "homepage": "https://AmandaMilovich.github.io/status-blog",
   "scripts": {
