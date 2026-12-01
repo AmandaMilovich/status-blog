@@ -32,7 +32,7 @@ export const App = () => {
     },
     {
       title: 'Week 7 Progress',
-      body: 'Back end application is almost complete. Amanda begins work on database. Work begins on SRS document. ',
+      body: 'Back-end application is almost complete. Amanda begins work on database. Work begins on SRS document. ',
       date: '10/11/2026',
     },
     {
