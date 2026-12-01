@@ -4,7 +4,7 @@ export const App = () => {
   const entries: Array<BlogEntryProps> = [
     {
       title: 'Team Members',
-      body: 'Ignacio Gonzalez, Amanda Milovich, and Santiago Rached Alverez',
+      body: 'Ignacio Gonzalez, Amanda Milovich, Santiago Rached Alverez',
     },
     {
       title: 'Project Overview',
